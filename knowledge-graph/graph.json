@@ -1,0 +1,1552 @@
+{
+  "meta": {
+    "version": 1,
+    "lastBuilt": "",
+    "repos": [
+      "iata-bix-converter-lib"
+    ],
+    "nodeCount": 67,
+    "edgeCount": 66,
+    "repoBreakdown": [
+      {
+        "repo": "iata-bix-converter-lib",
+        "docCount": 2,
+        "nodeCount": 67,
+        "edgeCount": 66
+      }
+    ],
+    "documents": []
+  },
+  "nodes": [
+    {
+      "id": "service:iata-bix-converter-lib",
+      "type": "service",
+      "name": "iata-bix-converter-lib",
+      "description": "Repository root.",
+      "properties": {},
+      "sources": [
+        "iata-bix-converter-lib"
+      ]
+    },
+    {
+      "id": "document:iata-bix-converter-lib/IATA_Baggage_Message_Conversion_Library_Coding_Spec_Java_CSharp_Python.md",
+      "type": "document",
+      "name": "IATA_Baggage_Message_Conversion_Library_Coding_Spec_Java_CSharp_Python.md",
+      "description": "",
+      "properties": {
+        "path": "IATA_Baggage_Message_Conversion_Library_Coding_Spec_Java_CSharp_Python.md"
+      },
+      "sources": [
+        "iata-bix-converter-lib/IATA_Baggage_Message_Conversion_Library_Coding_Spec_Java_CSharp_Python.md"
+      ]
+    },
+    {
+      "id": "document:iata-bix-converter-lib/README.md",
+      "type": "document",
+      "name": "README.md",
+      "description": "",
+      "properties": {
+        "path": "README.md"
+      },
+      "sources": [
+        "iata-bix-converter-lib/README.md"
+      ]
+    },
+    {
+      "id": "config:iata-bix-converter-lib/pom.xml",
+      "type": "config",
+      "name": "pom.xml",
+      "description": "",
+      "properties": {
+        "path": "pom.xml"
+      },
+      "sources": [
+        "iata-bix-converter-lib/pom.xml"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/BixConverter.java",
+      "type": "service",
+      "name": "BixConverter.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/BixConverter.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/BixConverter.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/ConverterOptions.java",
+      "type": "service",
+      "name": "ConverterOptions.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/ConverterOptions.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/ConverterOptions.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/builder/JsonBuilder.java",
+      "type": "service",
+      "name": "JsonBuilder.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/builder/JsonBuilder.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/builder/JsonBuilder.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/builder/XmlBuilder.java",
+      "type": "service",
+      "name": "XmlBuilder.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/builder/XmlBuilder.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/builder/XmlBuilder.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/builder/XsdStructure.java",
+      "type": "service",
+      "name": "XsdStructure.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/builder/XsdStructure.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/builder/XsdStructure.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Cardinality.java",
+      "type": "service",
+      "name": "Cardinality.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/config/Cardinality.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Cardinality.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Condition.java",
+      "type": "service",
+      "name": "Condition.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/config/Condition.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Condition.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ConfigReader.java",
+      "type": "service",
+      "name": "ConfigReader.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/config/ConfigReader.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ConfigReader.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ConstantRule.java",
+      "type": "service",
+      "name": "ConstantRule.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/config/ConstantRule.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ConstantRule.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/DataType.java",
+      "type": "service",
+      "name": "DataType.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/config/DataType.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/DataType.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/FieldRule.java",
+      "type": "service",
+      "name": "FieldRule.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/config/FieldRule.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/FieldRule.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/MappingProfile.java",
+      "type": "service",
+      "name": "MappingProfile.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/config/MappingProfile.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/MappingProfile.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Policy.java",
+      "type": "service",
+      "name": "Policy.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/config/Policy.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Policy.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ProfileKey.java",
+      "type": "service",
+      "name": "ProfileKey.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/config/ProfileKey.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ProfileKey.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ProfileLoader.java",
+      "type": "service",
+      "name": "ProfileLoader.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/config/ProfileLoader.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ProfileLoader.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ProfileRepository.java",
+      "type": "service",
+      "name": "ProfileRepository.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/config/ProfileRepository.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ProfileRepository.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Registry.java",
+      "type": "service",
+      "name": "Registry.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/config/Registry.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Registry.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/RegistryLoader.java",
+      "type": "service",
+      "name": "RegistryLoader.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/config/RegistryLoader.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/RegistryLoader.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/SegmentRule.java",
+      "type": "service",
+      "name": "SegmentRule.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/config/SegmentRule.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/SegmentRule.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Strictness.java",
+      "type": "service",
+      "name": "Strictness.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/config/Strictness.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Strictness.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/TargetPath.java",
+      "type": "service",
+      "name": "TargetPath.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/config/TargetPath.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/TargetPath.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Transform.java",
+      "type": "service",
+      "name": "Transform.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/config/Transform.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Transform.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/XmlRoot.java",
+      "type": "service",
+      "name": "XmlRoot.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/config/XmlRoot.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/XmlRoot.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/FieldException.java",
+      "type": "service",
+      "name": "FieldException.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/mapping/FieldException.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/FieldException.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/MappedDocument.java",
+      "type": "service",
+      "name": "MappedDocument.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/mapping/MappedDocument.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/MappedDocument.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/MappingEngine.java",
+      "type": "service",
+      "name": "MappingEngine.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/mapping/MappingEngine.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/MappingEngine.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/Node.java",
+      "type": "service",
+      "name": "Node.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/mapping/Node.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/Node.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/NodeWriter.java",
+      "type": "service",
+      "name": "NodeWriter.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/mapping/NodeWriter.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/NodeWriter.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/ValueCoercer.java",
+      "type": "service",
+      "name": "ValueCoercer.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/mapping/ValueCoercer.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/ValueCoercer.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/ConversionException.java",
+      "type": "service",
+      "name": "ConversionException.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/model/ConversionException.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/ConversionException.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/ConversionResult.java",
+      "type": "service",
+      "name": "ConversionResult.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/model/ConversionResult.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/ConversionResult.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Issue.java",
+      "type": "service",
+      "name": "Issue.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/model/Issue.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Issue.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/IssueCode.java",
+      "type": "service",
+      "name": "IssueCode.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/model/IssueCode.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/IssueCode.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/JsonConversionResult.java",
+      "type": "service",
+      "name": "JsonConversionResult.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/model/JsonConversionResult.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/JsonConversionResult.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Metrics.java",
+      "type": "service",
+      "name": "Metrics.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/model/Metrics.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Metrics.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Severity.java",
+      "type": "service",
+      "name": "Severity.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/model/Severity.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Severity.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Stage.java",
+      "type": "service",
+      "name": "Stage.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/model/Stage.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Stage.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/TargetFormat.java",
+      "type": "service",
+      "name": "TargetFormat.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/model/TargetFormat.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/TargetFormat.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/XmlConversionResult.java",
+      "type": "service",
+      "name": "XmlConversionResult.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/model/XmlConversionResult.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/XmlConversionResult.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/parser/ParsedMessage.java",
+      "type": "service",
+      "name": "ParsedMessage.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/parser/ParsedMessage.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/parser/ParsedMessage.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/parser/Segment.java",
+      "type": "service",
+      "name": "Segment.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/parser/Segment.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/parser/Segment.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/parser/TypeBParser.java",
+      "type": "service",
+      "name": "TypeBParser.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/parser/TypeBParser.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/parser/TypeBParser.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/validation/JsonSchemaValidator.java",
+      "type": "service",
+      "name": "JsonSchemaValidator.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/validation/JsonSchemaValidator.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/validation/JsonSchemaValidator.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/validation/SchemaResources.java",
+      "type": "service",
+      "name": "SchemaResources.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/validation/SchemaResources.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/validation/SchemaResources.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/validation/XmlSchemaValidator.java",
+      "type": "service",
+      "name": "XmlSchemaValidator.java",
+      "description": "",
+      "properties": {
+        "path": "src/main/java/org/iata/baggage/validation/XmlSchemaValidator.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/validation/XmlSchemaValidator.java"
+      ]
+    },
+    {
+      "id": "config:iata-bix-converter-lib/src/main/resources/config/bpm_default_json.yaml",
+      "type": "config",
+      "name": "bpm_default_json.yaml",
+      "description": "",
+      "properties": {
+        "path": "src/main/resources/config/bpm_default_json.yaml"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/resources/config/bpm_default_json.yaml"
+      ]
+    },
+    {
+      "id": "config:iata-bix-converter-lib/src/main/resources/config/bpm_default_xml.yaml",
+      "type": "config",
+      "name": "bpm_default_xml.yaml",
+      "description": "",
+      "properties": {
+        "path": "src/main/resources/config/bpm_default_xml.yaml"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/resources/config/bpm_default_xml.yaml"
+      ]
+    },
+    {
+      "id": "config:iata-bix-converter-lib/src/main/resources/config/bsm_default_xml.yaml",
+      "type": "config",
+      "name": "bsm_default_xml.yaml",
+      "description": "",
+      "properties": {
+        "path": "src/main/resources/config/bsm_default_xml.yaml"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/resources/config/bsm_default_xml.yaml"
+      ]
+    },
+    {
+      "id": "config:iata-bix-converter-lib/src/main/resources/config/registry.yaml",
+      "type": "config",
+      "name": "registry.yaml",
+      "description": "",
+      "properties": {
+        "path": "src/main/resources/config/registry.yaml"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/main/resources/config/registry.yaml"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/BixConverterTest.java",
+      "type": "service",
+      "name": "BixConverterTest.java",
+      "description": "",
+      "properties": {
+        "path": "src/test/java/org/iata/baggage/BixConverterTest.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/BixConverterTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/ConverterOptionsTest.java",
+      "type": "service",
+      "name": "ConverterOptionsTest.java",
+      "description": "",
+      "properties": {
+        "path": "src/test/java/org/iata/baggage/ConverterOptionsTest.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/ConverterOptionsTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/builder/BuilderTest.java",
+      "type": "service",
+      "name": "BuilderTest.java",
+      "description": "",
+      "properties": {
+        "path": "src/test/java/org/iata/baggage/builder/BuilderTest.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/builder/BuilderTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/config/ProfileLoaderTest.java",
+      "type": "service",
+      "name": "ProfileLoaderTest.java",
+      "description": "",
+      "properties": {
+        "path": "src/test/java/org/iata/baggage/config/ProfileLoaderTest.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/config/ProfileLoaderTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/config/RegistryAndRepositoryTest.java",
+      "type": "service",
+      "name": "RegistryAndRepositoryTest.java",
+      "description": "",
+      "properties": {
+        "path": "src/test/java/org/iata/baggage/config/RegistryAndRepositoryTest.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/config/RegistryAndRepositoryTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/config/RegistryLoaderFailureTest.java",
+      "type": "service",
+      "name": "RegistryLoaderFailureTest.java",
+      "description": "",
+      "properties": {
+        "path": "src/test/java/org/iata/baggage/config/RegistryLoaderFailureTest.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/config/RegistryLoaderFailureTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/config/TargetPathTest.java",
+      "type": "service",
+      "name": "TargetPathTest.java",
+      "description": "",
+      "properties": {
+        "path": "src/test/java/org/iata/baggage/config/TargetPathTest.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/config/TargetPathTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/MappingEngineTest.java",
+      "type": "service",
+      "name": "MappingEngineTest.java",
+      "description": "",
+      "properties": {
+        "path": "src/test/java/org/iata/baggage/mapping/MappingEngineTest.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/MappingEngineTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/NodeWriterTest.java",
+      "type": "service",
+      "name": "NodeWriterTest.java",
+      "description": "",
+      "properties": {
+        "path": "src/test/java/org/iata/baggage/mapping/NodeWriterTest.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/NodeWriterTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/TestNodes.java",
+      "type": "service",
+      "name": "TestNodes.java",
+      "description": "",
+      "properties": {
+        "path": "src/test/java/org/iata/baggage/mapping/TestNodes.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/TestNodes.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/ValueCoercerTest.java",
+      "type": "service",
+      "name": "ValueCoercerTest.java",
+      "description": "",
+      "properties": {
+        "path": "src/test/java/org/iata/baggage/mapping/ValueCoercerTest.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/ValueCoercerTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/model/ModelTest.java",
+      "type": "service",
+      "name": "ModelTest.java",
+      "description": "",
+      "properties": {
+        "path": "src/test/java/org/iata/baggage/model/ModelTest.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/model/ModelTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/parser/TypeBParserTest.java",
+      "type": "service",
+      "name": "TypeBParserTest.java",
+      "description": "",
+      "properties": {
+        "path": "src/test/java/org/iata/baggage/parser/TypeBParserTest.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/parser/TypeBParserTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/validation/ValidatorTest.java",
+      "type": "service",
+      "name": "ValidatorTest.java",
+      "description": "",
+      "properties": {
+        "path": "src/test/java/org/iata/baggage/validation/ValidatorTest.java"
+      },
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/validation/ValidatorTest.java"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "document:iata-bix-converter-lib/IATA_Baggage_Message_Conversion_Library_Coding_Spec_Java_CSharp_Python.md->PART_OF->service:iata-bix-converter-lib",
+      "source": "document:iata-bix-converter-lib/IATA_Baggage_Message_Conversion_Library_Coding_Spec_Java_CSharp_Python.md",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/IATA_Baggage_Message_Conversion_Library_Coding_Spec_Java_CSharp_Python.md"
+      ]
+    },
+    {
+      "id": "document:iata-bix-converter-lib/README.md->PART_OF->service:iata-bix-converter-lib",
+      "source": "document:iata-bix-converter-lib/README.md",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/README.md"
+      ]
+    },
+    {
+      "id": "config:iata-bix-converter-lib/pom.xml->PART_OF->service:iata-bix-converter-lib",
+      "source": "config:iata-bix-converter-lib/pom.xml",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/pom.xml"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/BixConverter.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/BixConverter.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/BixConverter.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/ConverterOptions.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/ConverterOptions.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/ConverterOptions.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/builder/JsonBuilder.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/builder/JsonBuilder.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/builder/JsonBuilder.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/builder/XmlBuilder.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/builder/XmlBuilder.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/builder/XmlBuilder.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/builder/XsdStructure.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/builder/XsdStructure.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/builder/XsdStructure.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Cardinality.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Cardinality.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Cardinality.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Condition.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Condition.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Condition.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ConfigReader.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ConfigReader.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ConfigReader.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ConstantRule.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ConstantRule.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ConstantRule.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/DataType.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/DataType.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/DataType.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/FieldRule.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/FieldRule.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/FieldRule.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/MappingProfile.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/MappingProfile.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/MappingProfile.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Policy.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Policy.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Policy.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ProfileKey.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ProfileKey.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ProfileKey.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ProfileLoader.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ProfileLoader.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ProfileLoader.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ProfileRepository.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ProfileRepository.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/ProfileRepository.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Registry.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Registry.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Registry.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/RegistryLoader.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/RegistryLoader.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/RegistryLoader.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/SegmentRule.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/SegmentRule.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/SegmentRule.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Strictness.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Strictness.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Strictness.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/TargetPath.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/TargetPath.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/TargetPath.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Transform.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Transform.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/Transform.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/XmlRoot.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/config/XmlRoot.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/config/XmlRoot.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/FieldException.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/FieldException.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/FieldException.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/MappedDocument.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/MappedDocument.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/MappedDocument.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/MappingEngine.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/MappingEngine.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/MappingEngine.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/Node.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/Node.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/Node.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/NodeWriter.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/NodeWriter.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/NodeWriter.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/ValueCoercer.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/ValueCoercer.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/mapping/ValueCoercer.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/ConversionException.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/ConversionException.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/ConversionException.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/ConversionResult.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/ConversionResult.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/ConversionResult.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Issue.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Issue.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Issue.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/IssueCode.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/IssueCode.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/IssueCode.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/JsonConversionResult.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/JsonConversionResult.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/JsonConversionResult.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Metrics.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Metrics.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Metrics.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Severity.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Severity.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Severity.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Stage.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Stage.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/Stage.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/TargetFormat.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/TargetFormat.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/TargetFormat.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/XmlConversionResult.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/model/XmlConversionResult.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/model/XmlConversionResult.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/parser/ParsedMessage.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/parser/ParsedMessage.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/parser/ParsedMessage.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/parser/Segment.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/parser/Segment.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/parser/Segment.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/parser/TypeBParser.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/parser/TypeBParser.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/parser/TypeBParser.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/validation/JsonSchemaValidator.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/validation/JsonSchemaValidator.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/validation/JsonSchemaValidator.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/validation/SchemaResources.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/validation/SchemaResources.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/validation/SchemaResources.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/validation/XmlSchemaValidator.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/main/java/org/iata/baggage/validation/XmlSchemaValidator.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/java/org/iata/baggage/validation/XmlSchemaValidator.java"
+      ]
+    },
+    {
+      "id": "config:iata-bix-converter-lib/src/main/resources/config/bpm_default_json.yaml->PART_OF->service:iata-bix-converter-lib",
+      "source": "config:iata-bix-converter-lib/src/main/resources/config/bpm_default_json.yaml",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/resources/config/bpm_default_json.yaml"
+      ]
+    },
+    {
+      "id": "config:iata-bix-converter-lib/src/main/resources/config/bpm_default_xml.yaml->PART_OF->service:iata-bix-converter-lib",
+      "source": "config:iata-bix-converter-lib/src/main/resources/config/bpm_default_xml.yaml",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/resources/config/bpm_default_xml.yaml"
+      ]
+    },
+    {
+      "id": "config:iata-bix-converter-lib/src/main/resources/config/bsm_default_xml.yaml->PART_OF->service:iata-bix-converter-lib",
+      "source": "config:iata-bix-converter-lib/src/main/resources/config/bsm_default_xml.yaml",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/resources/config/bsm_default_xml.yaml"
+      ]
+    },
+    {
+      "id": "config:iata-bix-converter-lib/src/main/resources/config/registry.yaml->PART_OF->service:iata-bix-converter-lib",
+      "source": "config:iata-bix-converter-lib/src/main/resources/config/registry.yaml",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/main/resources/config/registry.yaml"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/BixConverterTest.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/BixConverterTest.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/BixConverterTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/ConverterOptionsTest.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/ConverterOptionsTest.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/ConverterOptionsTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/builder/BuilderTest.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/builder/BuilderTest.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/builder/BuilderTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/config/ProfileLoaderTest.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/config/ProfileLoaderTest.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/config/ProfileLoaderTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/config/RegistryAndRepositoryTest.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/config/RegistryAndRepositoryTest.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/config/RegistryAndRepositoryTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/config/RegistryLoaderFailureTest.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/config/RegistryLoaderFailureTest.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/config/RegistryLoaderFailureTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/config/TargetPathTest.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/config/TargetPathTest.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/config/TargetPathTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/MappingEngineTest.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/MappingEngineTest.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/MappingEngineTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/NodeWriterTest.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/NodeWriterTest.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/NodeWriterTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/TestNodes.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/TestNodes.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/TestNodes.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/ValueCoercerTest.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/ValueCoercerTest.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/mapping/ValueCoercerTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/model/ModelTest.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/model/ModelTest.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/model/ModelTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/parser/TypeBParserTest.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/parser/TypeBParserTest.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/parser/TypeBParserTest.java"
+      ]
+    },
+    {
+      "id": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/validation/ValidatorTest.java->PART_OF->service:iata-bix-converter-lib",
+      "source": "service:iata-bix-converter-lib/src/test/java/org/iata/baggage/validation/ValidatorTest.java",
+      "target": "service:iata-bix-converter-lib",
+      "type": "PART_OF",
+      "description": "",
+      "weight": 1,
+      "sources": [
+        "iata-bix-converter-lib/src/test/java/org/iata/baggage/validation/ValidatorTest.java"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+schemaVersion: "1.0.0"
+registry:
+  BSM:
+    defaultProfiles:
+      xml: BSM_default_xml
+    profiles:
+      - name: BSM_default_xml
+        targetFormat: xml
+        path: config/bsm_default_xml.yaml
+  BPM:
+    defaultProfiles:
+      xml: BPM_default_xml
+      json: BPM_default_json
+    profiles:
+      - name: BPM_default_xml
+        targetFormat: xml
+        path: config/bpm_default_xml.yaml
+      - name: BPM_default_json
+        targetFormat: json
+        path: config/bpm_default_json.yaml
+  BCM:
+    profiles: []
+  BMM:
+    profiles: []
+  BTM:
+    profiles: []
+  BUM:
+    profiles: []
+  BNS:
+    profiles: []
+  BRQ:
+    profiles: []
