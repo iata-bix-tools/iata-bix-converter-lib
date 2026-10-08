@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BIX profile registry",
+  "type": "object",
+  "required": ["schemaVersion", "registry"],
+  "properties": {
+    "schemaVersion": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "registry": {
+      "type": "object",
+      "propertyNames": {"pattern": "^[A-Z]{3}$"},
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "defaultProfiles": {
+            "type": "object",
+            "properties": {"xml": {"type": "string"}, "json": {"type": "string"}},
+            "additionalProperties": false
+          },
+          "profiles": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["name", "targetFormat", "path"],
+              "properties": {
+                "name": {"type": "string", "minLength": 1},
+                "targetFormat": {"enum": ["xml", "json"]},
+                "path": {"type": "string", "minLength": 1}
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
