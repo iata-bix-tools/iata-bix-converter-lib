@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!--
+<what>
+Message from Handler (BHS) to Airline
+Process=Originating-Departure
+Owner=Passenger with booking
+</what>
+<tty>
+BPM
+.V/1LAAA
+.J/S/SMARTSORT/T3BHS/09SEP/155337L/ATRSF2/MU3
+.F/AS0801/09SEP/BBB/J
+.N/5027318374001
+.P/KANE/PATRICK
+.L/DHVVNO
+.E/PRIO
+ENDBPM
+<tty/>
+-->
+<ns:IATA_Baggage_BagRS xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns="http://www.iata.org/IATA/2015/BIX/00/IATA_Baggage_CommonTypes" xmlns:ns="http://www.iata.org/IATA/2015/BIX/00/IATA_Baggage_BagRS">
+  <ns:BagSegment>
+    <Bag>
+      <BagTag>
+        <IssuerCode>027</IssuerCode>
+        <SerialNumberID>318374</SerialNumberID>
+        <UsageCode>5</UsageCode>
+      </BagTag>
+      <Owner>
+        <GivenName>PATRICK</GivenName>
+        <Role>
+          <Pax>
+            <Booking>
+              <BookingID>DHVVNO</BookingID>
+            </Booking>
+          </Pax>
+        </Role>
+        <Surname>KANE</Surname>
+      </Owner>
+    </Bag>
+    <BaggageProcess>
+      <Agent>
+        <Agency>
+          <AgencyCode>SMARTSORT</AgencyCode>
+        </Agency>
+      </Agent>
+      <BaggageEvent>
+        <ActualDateTime>2024-09-09T15:53:37</ActualDateTime>
+        <Facility>
+          <FacilityID>ATRSF2</FacilityID>
+          <Station>
+            <IATA_LocationCode>AAA</IATA_LocationCode>
+          </Station>
+        </Facility>
+        <Scanner>
+          <ScannerID>T3BHS</ScannerID>
+        </Scanner>
+      </BaggageEvent>
+      <BaggageProcessCode>L</BaggageProcessCode>
+      <BaggageSubProcessCode>Package</BaggageSubProcessCode>
+      <BaggageSubSubProcessCode>Deliver</BaggageSubSubProcessCode>
+    </BaggageProcess>
+    <CarryingSegment>
+      <AircraftScheduledDepDateTime>2024-09-09T00:00:00</AircraftScheduledDepDateTime>
+      <ArrivalIATA_LocationCode>BBB</ArrivalIATA_LocationCode>
+      <CarrierDesigCode>AS</CarrierDesigCode>
+      <DepIATA_LocationCode>AAA</DepIATA_LocationCode>
+      <FlightNumberText>0801</FlightNumberText>
+    </CarryingSegment>
+    <ClassOfServiceCode>J</ClassOfServiceCode>
+    <Delivery>
+      <Facility>
+        <FacilityID>MU3</FacilityID>
+        <Station>
+          <IATA_LocationCode>AAA</IATA_LocationCode>
+        </Station>
+      </Facility>
+    </Delivery>
+    <Exception>
+      <ExceptionCode>PRIO</ExceptionCode>
+    </Exception>
+  </ns:BagSegment>
+</ns:IATA_Baggage_BagRS>

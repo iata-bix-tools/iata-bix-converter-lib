@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!--
+<what>
+Message from Handler (BHS) to Airline
+Process=Originating-Departure
+Owner=Passenger with booking
+</what>
+<tty>
+BPM
+.V/1TCCC
+.J/S/SMARTSORT/T1BHS/09SEP/145337L/ATRAA1
+.F/AS0800/09SEP/DDD/J
+.I/BB0801/09SEP/BBB/J       note no visibility on origin of trip AAA
+.O/AS0799/09SEP/EEE/J
+.N/5027318374001
+.P/KANE/PATRICK
+.L/DHVVNO
+.E/PRIO
+ENDBPM
+</tty>
+-->
+<ns:IATA_Baggage_BagRS xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns="http://www.iata.org/IATA/2015/BIX/00/IATA_Baggage_CommonTypes" xmlns:ns="http://www.iata.org/IATA/2015/BIX/00/IATA_Baggage_BagRS">
+  <ns:BagSegment>
+    <Bag>
+      <BagTag>
+        <IssuerCode>027</IssuerCode>
+        <SerialNumberID>318374</SerialNumberID>
+        <UsageCode>5</UsageCode>
+      </BagTag>
+      <Owner>
+        <GivenName>PATRICK</GivenName>
+        <Role>
+          <Pax>
+            <Booking>
+              <BookingID>DHVVNO</BookingID>
+            </Booking>
+          </Pax>
+        </Role>
+        <Surname>KANE</Surname>
+      </Owner>
+    </Bag>
+    <BaggageProcess>
+      <Agent>
+        <Agency>
+          <AgencyCode>SMARTSORT</AgencyCode>
+        </Agency>
+      </Agent>
+      <BaggageEvent>
+        <ActualDateTime>2024-09-09T14:53:37</ActualDateTime>
+        <Facility>
+          <FacilityID>ATRAA1</FacilityID>
+          <Station>
+            <IATA_LocationCode>CCC</IATA_LocationCode>
+          </Station>
+        </Facility>
+        <Scanner>
+          <ScannerID>T1BHS</ScannerID>
+        </Scanner>
+      </BaggageEvent>
+      <BaggageProcessCode>T</BaggageProcessCode>
+      <BaggageSubProcessCode>Screen</BaggageSubProcessCode>
+      <BaggageSubSubProcessCode>Acquire</BaggageSubSubProcessCode>
+    </BaggageProcess>
+    <CarryingSegment>
+      <AircraftScheduledDepDateTime>2024-09-09T00:00:00</AircraftScheduledDepDateTime>
+      <ArrivalIATA_LocationCode>DDD</ArrivalIATA_LocationCode>
+      <CarrierDesigCode>AS</CarrierDesigCode>
+      <DepIATA_LocationCode>CCC</DepIATA_LocationCode>
+      <FlightNumberText>0800</FlightNumberText>
+    </CarryingSegment>
+    <ClassOfServiceCode>J</ClassOfServiceCode>
+    <DeliveringBagSegment>
+      <!-- Originating segment added -->
+      <AircraftScheduledDepDateTime>2024-09-09T00:00:00</AircraftScheduledDepDateTime>
+      <ArrivalIATA_LocationCode>BBB</ArrivalIATA_LocationCode>
+      <CarrierDesigCode>AS</CarrierDesigCode>
+      <ClassOfServiceCode>J</ClassOfServiceCode>
+      <DeliveringJourneyOrdinal>1</DeliveringJourneyOrdinal>
+      <DepIATA_LocationCode>AAA</DepIATA_LocationCode>
+      <FlightNumberText>0802</FlightNumberText>
+    </DeliveringBagSegment>
+    <DeliveringBagSegment>
+      <AircraftScheduledDepDateTime>2024-09-09T00:00:00</AircraftScheduledDepDateTime>
+      <ArrivalIATA_LocationCode>CCC</ArrivalIATA_LocationCode>
+      <CarrierDesigCode>BB</CarrierDesigCode>
+      <ClassOfServiceCode>J</ClassOfServiceCode>
+      <DeliveringJourneyOrdinal>2</DeliveringJourneyOrdinal>
+      <DepIATA_LocationCode>BBB</DepIATA_LocationCode>
+      <FlightNumberText>0801</FlightNumberText>
+    </DeliveringBagSegment>
+    <Exception>
+      <ExceptionCode>PRIO</ExceptionCode>
+    </Exception>
+    <OnwardBagSegment>
+      <AircraftScheduledDepDateTime>2024-09-09T00:00:00</AircraftScheduledDepDateTime>
+      <ArrivalIATA_LocationCode>EEE</ArrivalIATA_LocationCode>
+      <CarrierDesigCode>AS</CarrierDesigCode>
+      <ClassOfServiceCode>J</ClassOfServiceCode>
+      <DepIATA_LocationCode>DDD</DepIATA_LocationCode>
+      <FlightNumberText>0799</FlightNumberText>
+      <OnwardJourneyOrdinal>1</OnwardJourneyOrdinal>
+    </OnwardBagSegment>
+    <RecapInstructions>
+      <SegmentSecurityControls>
+        <AuthorityToLoadInd>true</AuthorityToLoadInd>
+        <BagTagStatusCode>A</BagTagStatusCode>
+        <PaxStatus>
+          <BoardingStatusCode>C</BoardingStatusCode>
+          <CheckInSeqNumber>46</CheckInSeqNumber>
+          <SeatID>01D</SeatID>
+          <SecurityProfileStatusInd>false</SecurityProfileStatusInd>
+        </PaxStatus>
+      </SegmentSecurityControls>
+    </RecapInstructions>
+  </ns:BagSegment>
+</ns:IATA_Baggage_BagRS>

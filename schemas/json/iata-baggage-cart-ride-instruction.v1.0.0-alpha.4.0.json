@@ -1,0 +1,33 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://standards-test.developer.iata.org/iata-baggage-cart-ride-instruction.v1.0.0-alpha.4.0.json",
+    "title": "cart ride instruction",
+    "description": "Cart Ride Instruction message",
+    "type": "object",
+    "required": [
+        "data",
+        "meta"
+    ],
+    "properties": {
+        "data": {
+            "title": "data",
+            "description": "A use of a baggage cart to package a collection of bags of same segregation for transport between terminal and aircraft stand",
+            "$ref": "https://standards-test.developer.iata.org/iata-baggage-library.v1.0.0-alpha.4.0.json#/$defs/InstructionForCartRide"
+        },
+        "meta": {
+            "title": "metadata",
+            "type": "object",
+            "required": [
+                "schema"
+            ],
+            "properties": {
+                "schema": {
+                    "type": "string",
+                    "const": "https://standards-test.developer.iata.org/iata-baggage-cart-ride-instruction.v1.0.0-alpha.4.0.json"
+                }
+            },
+            "additionalProperties": true
+        }
+    },
+    "additionalProperties": false
+}

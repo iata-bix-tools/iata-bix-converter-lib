@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!--
+cannot be expressed in RP1745
+-->
+<ns:IATA_Baggage_ULD_RQ xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns="http://www.iata.org/IATA/2015/BIX/00/IATA_Baggage_CommonTypes" xmlns:ns="http://www.iata.org/IATA/2015/BIX/00/IATA_Baggage_ULD_RQ">
+  <ns:ULD_Allocation>
+    <BaggageProcess>
+      <BaggageEvent>
+        <Facility>
+          <Station>
+            <IATA_LocationCode>EEE</IATA_LocationCode>
+          </Station>
+        </Facility>
+      </BaggageEvent>
+      <BaggageProcessCode>X</BaggageProcessCode>
+    </BaggageProcess>
+    <CarryingSegment>
+      <AircraftScheduledDepDateTime>2024-09-09T00:00:01</AircraftScheduledDepDateTime>
+      <ArrivalIATA_LocationCode>DDD</ArrivalIATA_LocationCode>
+      <CarrierDesigCode>AS</CarrierDesigCode>
+      <DepIATA_LocationCode>DDD</DepIATA_LocationCode>
+      <FlightNumberText>0799</FlightNumberText>
+    </CarryingSegment>
+    <CommodityCode>BP</CommodityCode>
+    <RecapOutcomes>
+      <ULD_LoadPosition>
+        <ULD_LoadPositionID>22L</ULD_LoadPositionID>
+      </ULD_LoadPosition>
+    </RecapOutcomes>
+    <ULD>
+      <OwnerCode>1C</OwnerCode>
+      <SerialNumberID>3208</SerialNumberID>
+      <TypeCode>AKE</TypeCode>
+    </ULD>
+  </ns:ULD_Allocation>
+</ns:IATA_Baggage_ULD_RQ>

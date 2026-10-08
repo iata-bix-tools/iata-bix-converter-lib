@@ -1,0 +1,97 @@
+{
+    "data": {
+        "bag": {
+            "bagTag": {
+                "issuerCode": "027",
+                "serialNumberIdentifier": "318374",
+                "usageCode": "5"
+            },
+            "owner": {
+                "givenName": [
+                    "PATRICK"
+                ],
+                "role": {
+                    "pax": {
+                        "booking": {
+                            "bookingIdentifier": "DHVVNO"
+                        }
+                    }
+                },
+                "surname": "KANE"
+            }
+        },
+        "baggageProcess": {
+            "baggageEvent": {
+                "facility": {
+                    "station": {
+                        "iataLocationCode": "CCC"
+                    }
+                }
+            },
+            "baggageProcessCode": "T"
+        },
+        "carryingSegment": {
+            "aircraftScheduledDepDateTime": "2024-09-10T00:00:00",
+            "arrivalIataLocationCode": "PHX",
+            "arrivalTerminalCode": "2",
+            "carrierDesigCode": "AA",
+            "depIataLocationCode": "CCC",
+            "flightNumberText": "1218"
+        },
+        "classOfServiceCode": "Y",
+        "deliveringBagSegment": [
+            {
+                "aircraftScheduledDepDateTime": "2024-09-09T00:00:00",
+                "arrivalIataLocationCode": "BBB",
+                "carrierDesigCode": "AS",
+                "classOfServiceCode": "J",
+                "deliveringJourneyOrdinal": 1,
+                "depIataLocationCode": "AAA",
+                "flightNumberText": "0802"
+            },
+            {
+                "aircraftScheduledDepDateTime": "2024-09-09T00:00:00",
+                "arrivalIataLocationCode": "CCC",
+                "carrierDesigCode": "BB",
+                "classOfServiceCode": "J",
+                "deliveringJourneyOrdinal": 2,
+                "depIataLocationCode": "BBB",
+                "flightNumberText": "0801"
+            }
+        ],
+        "exception": [
+            {
+                "exceptionCode": "PRIO"
+            },
+            {
+                "exceptionCode": "RUSH"
+            }
+        ],
+        "internalAirlineData": [
+            "02"
+        ],
+        "onwardBagSegment": [
+            {
+                "aircraftScheduledDepDateTime": "2024-09-10T00:00:00",
+                "arrivalIataLocationCode": "EEE",
+                "carrierDesigCode": "CC",
+                "classOfServiceCode": "Y",
+                "depIataLocationCode": "PHX",
+                "depTerminalCode": "2",
+                "flightNumberText": "2660",
+                "onwardJourneyOrdinal": 0
+            }
+        ],
+        "segmentSecurityControls": {
+            "authorityToLoadInd": false,
+            "paxStatus": {
+                "boardingStatusCode": "N",
+                "checkInSeqNumber": 0,
+                "seatIdentifier": "10B"
+            }
+        }
+    },
+    "meta": {
+        "schema": "https://standards-test.developer.iata.org/iata-baggage-bag-segment-instruction.v1.0.0-alpha.4.0.json"
+    }
+}

@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!--
+<what>
+Message from Handler (BHS) to Airline
+Process=Originating-Departure
+Owner=Passenger with booking
+Internal Airline Data
+</what>
+<tty>
+BPM
+.V/1LAAA
+.J/S/SMARTSORT/T2BHS/09SEP/150337L/ATRSC1
+.F/AS0801/09SEP/BBB/J
+.N/5027318374001
+.P/KANE/PATRICK
+.L/DHVVNO
+.E/PRIO
+.X//CLR//AT/TSA123
+ENDBPM
+<tty/>
+-->
+<ns:IATA_Baggage_BagRS xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns="http://www.iata.org/IATA/2015/BIX/00/IATA_Baggage_CommonTypes" xmlns:ns="http://www.iata.org/IATA/2015/BIX/00/IATA_Baggage_BagRS">
+  <ns:BagSegment>
+    <Bag>
+      <BagTag>
+        <IssuerCode>027</IssuerCode>
+        <SerialNumberID>318374</SerialNumberID>
+        <UsageCode>5</UsageCode>
+      </BagTag>
+      <Owner>
+        <GivenName>PATRICK</GivenName>
+        <Role>
+          <Pax>
+            <Booking>
+              <BookingID>DHVVNO</BookingID>
+            </Booking>
+          </Pax>
+        </Role>
+        <Surname>KANE</Surname>
+      </Owner>
+    </Bag>
+    <BaggageProcess>
+      <Agent>
+        <Agency>
+          <AgencyCode>SMARTSORT</AgencyCode>
+        </Agency>
+      </Agent>
+      <BaggageEvent>
+        <ActualDateTime>2024-09-09T15:03:37</ActualDateTime>
+        <Facility>
+          <FacilityID>ATRAA1</FacilityID>
+          <Station>
+            <IATA_LocationCode>AAA</IATA_LocationCode>
+          </Station>
+        </Facility>
+        <Scanner>
+          <ScannerID>T1BHS</ScannerID>
+        </Scanner>
+      </BaggageEvent>
+      <BaggageProcessCode>L</BaggageProcessCode>
+      <BaggageSubProcessCode>Screen</BaggageSubProcessCode>
+      <BaggageSubSubProcessCode>Screen</BaggageSubSubProcessCode>
+    </BaggageProcess>
+    <CarryingSegment>
+      <AircraftScheduledDepDateTime>2024-09-09T00:00:00</AircraftScheduledDepDateTime>
+      <ArrivalIATA_LocationCode>BBB</ArrivalIATA_LocationCode>
+      <CarrierDesigCode>AS</CarrierDesigCode>
+      <DepIATA_LocationCode>AAA</DepIATA_LocationCode>
+      <FlightNumberText>0801</FlightNumberText>
+    </CarryingSegment>
+    <ClassOfServiceCode>J</ClassOfServiceCode>
+    <Exception>
+      <ExceptionCode>PRIO</ExceptionCode>
+    </Exception>
+    <InternalAirlineData>.02FLL/GTE/XBW</InternalAirlineData>
+    <SegmentSecurityOutcomes>
+      <ScreeningEntityID>TSA123</ScreeningEntityID>
+      <ScreeningMethodCode>AT</ScreeningMethodCode>
+      <ScreeningResultStatusCode>CLR</ScreeningResultStatusCode>
+    </SegmentSecurityOutcomes>
+  </ns:BagSegment>
+</ns:IATA_Baggage_BagRS>

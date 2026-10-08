@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!--
+<what>
+Instructions from Airline to Handler at Transfer Departure, minimal data
+Assume four segments (AAA-BBB-CCC-DDD-EEE), departure from CCC
+</what>
+<tty>
+BSM
+.V/1FCCC                    note use of non-existing code, I follow logic of X in identifying segments, i.e. .I becomes active (carrying) segment
+.F/AS0800/09SEP/DDD/J
+.I/BB0801/09SEP/BBB/J       note no visibility on origin of trip AAA
+.O/AS0799/09SEP/EEE/J
+.N/5027318374001
+.P/KANE/PATRICK
+.L/DHVVNO
+.T/68FE3E
+.E/PRIO
+ENDBSM
+</tty>
+-->
+<ns:IATA_Baggage_BagRQ xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns="http://www.iata.org/IATA/2015/BIX/00/IATA_Baggage_CommonTypes" xmlns:ns="http://www.iata.org/IATA/2015/BIX/00/IATA_Baggage_BagRQ">
+  <ns:BagSegment>
+    <Bag>
+      <BagTag>
+        <IssuerCode>027</IssuerCode>
+        <Printer>
+          <DeviceID>68FE3E</DeviceID>
+        </Printer>
+        <SerialNumberID>318374</SerialNumberID>
+        <UsageCode>5</UsageCode>
+      </BagTag>
+      <Owner>
+        <GivenName>PATRICK</GivenName>
+        <Role>
+          <Pax>
+            <Booking>
+              <BookingID>DHVVNO</BookingID>
+            </Booking>
+          </Pax>
+        </Role>
+        <Surname>KANE</Surname>
+      </Owner>
+    </Bag>
+    <BaggageProcess>
+      <BaggageEvent>
+        <Facility>
+          <Station>
+            <IATA_LocationCode>CCC</IATA_LocationCode>
+          </Station>
+        </Facility>
+      </BaggageEvent>
+      <BaggageProcessCode>F</BaggageProcessCode>
+    </BaggageProcess>
+    <CarryingSegment>
+      <AircraftScheduledDepDateTime>2024-09-09T00:00:00</AircraftScheduledDepDateTime>
+      <ArrivalIATA_LocationCode>CCC</ArrivalIATA_LocationCode>
+      <CarrierDesigCode>BB</CarrierDesigCode>
+      <DepIATA_LocationCode>BBB</DepIATA_LocationCode>
+      <FlightNumberText>0801</FlightNumberText>
+    </CarryingSegment>
+    <ClassOfServiceCode>J</ClassOfServiceCode>
+    <DeliveringBagSegment>
+      <!-- Originating segment added -->
+      <AircraftScheduledDepDateTime>2024-09-09T00:00:00</AircraftScheduledDepDateTime>
+      <ArrivalIATA_LocationCode>BBB</ArrivalIATA_LocationCode>
+      <CarrierDesigCode>AS</CarrierDesigCode>
+      <ClassOfServiceCode>J</ClassOfServiceCode>
+      <DeliveringJourneyOrdinal>1</DeliveringJourneyOrdinal>
+      <DepIATA_LocationCode>AAA</DepIATA_LocationCode>
+      <FlightNumberText>0802</FlightNumberText>
+    </DeliveringBagSegment>
+    <Exception>
+      <ExceptionCode>PRIO</ExceptionCode>
+    </Exception>
+    <OnwardBagSegment>
+      <AircraftScheduledDepDateTime>2024-09-09T00:00:00</AircraftScheduledDepDateTime>
+      <ArrivalIATA_LocationCode>DDD</ArrivalIATA_LocationCode>
+      <CarrierDesigCode>AS</CarrierDesigCode>
+      <ClassOfServiceCode>J</ClassOfServiceCode>
+      <DepIATA_LocationCode>CCC</DepIATA_LocationCode>
+      <FlightNumberText>0800</FlightNumberText>
+      <OnwardJourneyOrdinal>1</OnwardJourneyOrdinal>
+    </OnwardBagSegment>
+    <OnwardBagSegment>
+      <AircraftScheduledDepDateTime>2024-09-09T00:00:00</AircraftScheduledDepDateTime>
+      <ArrivalIATA_LocationCode>EEE</ArrivalIATA_LocationCode>
+      <CarrierDesigCode>AS</CarrierDesigCode>
+      <ClassOfServiceCode>J</ClassOfServiceCode>
+      <DepIATA_LocationCode>DDD</DepIATA_LocationCode>
+      <FlightNumberText>0799</FlightNumberText>
+      <OnwardJourneyOrdinal>2</OnwardJourneyOrdinal>
+    </OnwardBagSegment>
+  </ns:BagSegment>
+</ns:IATA_Baggage_BagRQ>
