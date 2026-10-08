@@ -54,6 +54,16 @@ public final class BixConverter {
     this.jsonValidator = new JsonSchemaValidator(options.maxSchemaFindings());
   }
 
+  /**
+   * Converts a Type-B message to schema-validated BIX XML.
+   *
+   * @param rawMessage the raw Type-B message text
+   * @param messageType the message type, for example {@code BSM} or {@code BPM}
+   * @param profileName optional registry profile name; ignored when {@code configPath} is present
+   * @param configPath optional explicit mapping profile path, subject to {@link ConverterOptions}
+   * @return a result carrying the payload on success, otherwise structured errors; never throws
+   *     for message content problems
+   */
   public XmlConversionResult convertTypeBToXml(
       String rawMessage,
       String messageType,
@@ -74,6 +84,16 @@ public final class BixConverter {
         o.metrics());
   }
 
+  /**
+   * Converts a Type-B message to schema-validated BIX JSON.
+   *
+   * @param rawMessage the raw Type-B message text
+   * @param messageType the message type, for example {@code BSM} or {@code BPM}
+   * @param profileName optional registry profile name; ignored when {@code configPath} is present
+   * @param configPath optional explicit mapping profile path, subject to {@link ConverterOptions}
+   * @return a result carrying the payload on success, otherwise structured errors; never throws
+   *     for message content problems
+   */
   public JsonConversionResult convertTypeBToJson(
       String rawMessage,
       String messageType,

@@ -16,6 +16,8 @@ if (r.success()) { String xml = r.payload(); }
   `ConverterOptions.allowedConfigRoots`.
 - Failures return structured `Issue`s (no message content is echoed or logged).
 
+Build and test with Java 21 (`maven.compiler.release` in `pom.xml`): `mvn test`.
+
 ## Known gaps
 - Default profiles cover departure flows (`.F/.N/.S/.L/.P/...`); `.I`, `.O`, `.U`, `.Q`, `.R`, `.W`
   yield `TYPEB_UNKNOWN_SEGMENT` warnings, and ULD messages are unsupported.
