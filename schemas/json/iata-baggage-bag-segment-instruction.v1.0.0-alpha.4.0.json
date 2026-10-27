@@ -1,0 +1,33 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://standards-test.developer.iata.org/iata-baggage-bag-segment-instruction.v1.0.0-alpha.4.0.json",
+    "title": "bag segment instruction",
+    "description": "Bag Segment Instruction message",
+    "type": "object",
+    "required": [
+        "data",
+        "meta"
+    ],
+    "properties": {
+        "data": {
+            "title": "data",
+            "description": "An allocation of a bag to a specific set of consecutive legs and a load position in vehicle performing the legs",
+            "$ref": "https://standards-test.developer.iata.org/iata-baggage-library.v1.0.0-alpha.4.0.json#/$defs/InstructionForBagSegment"
+        },
+        "meta": {
+            "title": "metadata",
+            "type": "object",
+            "required": [
+                "schema"
+            ],
+            "properties": {
+                "schema": {
+                    "type": "string",
+                    "const": "https://standards-test.developer.iata.org/iata-baggage-bag-segment-instruction.v1.0.0-alpha.4.0.json"
+                }
+            },
+            "additionalProperties": true
+        }
+    },
+    "additionalProperties": false
+}
